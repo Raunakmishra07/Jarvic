@@ -403,6 +403,176 @@
   </div>
 
   <script>
+    const ncertClass10Math = {
+  "1": {
+    title: "Chapter 1: Real Numbers",
+    formulas: [
+      "Fundamental Theorem of Arithmetic: Every composite number can be expressed as a product of primes uniquely.",
+      "HCF & LCM Relation: HCF(a, b) × LCM(a, b) = a × b (for two positive integers).",
+      "Irrationality Proofs: If prime p divides a², then p divides a (used to prove √2, √3, √5 are irrational)."
+    ]
+  },
+  "2": {
+    title: "Chapter 2: Polynomials",
+    formulas: [
+      "Standard Quadratic Polynomial: P(x) = ax² + bx + c (where a ≠ 0).",
+      "Sum of Zeroes (α + β) = -b / a",
+      "Product of Zeroes (α × β) = c / a",
+      "Forming a Quadratic Polynomial: k[x² - (α + β)x + αβ]"
+    ]
+  },
+  "3": {
+    title: "Chapter 3: Pair of Linear Equations in Two Variables",
+    formulas: [
+      "Standard Form: a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0",
+      "Intersecting Lines (1 Unique Solution - Consistent): a₁/a₂ ≠ b₁/b₂",
+      "Coincident Lines (Infinite Solutions - Consistent): a₁/a₂ = b₁/b₂ = c₁/c₂",
+      "Parallel Lines (No Solution - Inconsistent): a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+      "Solving Methods: Substitution Method & Elimination Method."
+    ]
+  },
+  "4": {
+    title: "Chapter 4: Quadratic Equations",
+    formulas: [
+      "Standard Form: ax² + bx + c = 0 (a ≠ 0)",
+      "Discriminant (D) = b² - 4ac",
+      "Quadratic Formula: x = [-b ± √(b² - 4ac)] / 2a",
+      "Nature of Roots: D > 0 (Two distinct real roots), D = 0 (Two equal real roots), D < 0 (No real roots)."
+    ]
+  },
+  "5": {
+    title: "Chapter 5: Arithmetic Progressions (AP)",
+    formulas: [
+      "General AP: a, a + d, a + 2d, a + 3d...",
+      "nth Term: aₙ = a + (n - 1)d",
+      "Sum of first n terms: Sₙ = (n/2)[2a + (n - 1)d]",
+      "Sum when first (a) & last term (l) are known: Sₙ = (n/2)(a + l)",
+      "nth term from the end: l - (n - 1)d"
+    ]
+  },
+  "6": {
+    title: "Chapter 6: Triangles",
+    formulas: [
+      "Basic Proportionality Theorem (Thales Theorem): If a line is drawn parallel to one side of a triangle intersecting the other two sides, it divides them in the same ratio (AD/DB = AE/EC).",
+      "Converse of BPT: If AD/DB = AE/EC, then DE ∥ BC.",
+      "Similarity Criteria: AAA (or AA), SSS, and SAS."
+    ]
+  },
+  "7": {
+    title: "Chapter 7: Coordinate Geometry",
+    formulas: [
+      "Distance Formula: √[(x₂ - x₁)² + (y₂ - y₁)²]",
+      "Distance from Origin (0,0): √(x² + y²)",
+      "Section Formula (Ratio m₁:m₂): [(m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂)]",
+      "Mid-Point Formula: [(x₁ + x₂)/2, (y₁ + y₂)/2]"
+    ]
+  },
+  "8": {
+    title: "Chapter 8: Introduction to Trigonometry",
+    formulas: [
+      "Ratios: sin θ = P/H, cos θ = B/H, tan θ = P/B, cosec θ = H/P, sec θ = H/B, cot θ = B/P",
+      "Identity 1: sin²θ + cos²θ = 1",
+      "Identity 2: 1 + tan²θ = sec²θ",
+      "Identity 3: 1 + cot²θ = cosec²θ",
+      "Standard Values (0°, 30°, 45°, 60°, 90°): sin = [0, 1/2, 1/√2, √3/2, 1]; cos = [1, √3/2, 1/√2, 1/2, 0]; tan = [0, 1/√3, 1, √3, Not Defined]"
+    ]
+  },
+  "9": {
+    title: "Chapter 9: Some Applications of Trigonometry",
+    formulas: [
+      "Angle of Elevation: Angle formed above the horizontal line when looking UP at an object.",
+      "Angle of Depression: Angle formed below the horizontal line when looking DOWN at an object.",
+      "Tip: Always draw a right-angled triangle and use tan θ = Height / Base for most height-and-distance questions."
+    ]
+  },
+  "10": {
+    title: "Chapter 10: Circles",
+    formulas: [
+      "Theorem 10.1: The tangent at any point of a circle is perpendicular (90°) to the radius through the point of contact.",
+      "Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal (PQ = PR)."
+    ]
+  },
+  "11": {
+    title: "Chapter 11: Areas Related to Circles",
+    formulas: [
+      "Circumference = 2πr | Area of Circle = πr²",
+      "Length of Arc of Sector = (θ / 360°) × 2πr",
+      "Area of Minor Sector = (θ / 360°) × πr²",
+      "Area of Major Sector = πr² - Area of Minor Sector",
+      "Area of Minor Segment = Area of Minor Sector - Area of Triangle"
+    ]
+  },
+  "12": {
+    title: "Chapter 12: Surface Areas and Volumes",
+    formulas: [
+      "Cuboid: LSA = 2h(l + b) | TSA = 2(lb + bh + hl) | Volume = l × b × h",
+      "Cube: LSA = 4a² | TSA = 6a² | Volume = a³",
+      "Cylinder: CSA = 2πrh | TSA = 2πr(r + h) | Volume = πr²h",
+      "Cone: l = √(r² + h²) | CSA = πrl | TSA = πr(r + l) | Volume = (1/3)πr²h",
+      "Sphere: Surface Area = 4πr² | Volume = (4/3)πr³",
+      "Hemisphere: CSA = 2πr² | TSA = 3πr² | Volume = (2/3)πr³"
+    ]
+  },
+  "13": {
+    title: "Chapter 13: Statistics",
+    formulas: [
+      "Direct Mean: x̄ = Σ(fᵢxᵢ) / Σfᵢ",
+      "Assumed Mean: x̄ = a + [Σ(fᵢdᵢ) / Σfᵢ] (where dᵢ = xᵢ - a)",
+      "Step-Deviation Mean: x̄ = a + [Σ(fᵢuᵢ) / Σfᵢ] × h",
+      "Median = l + [(n/2 - cf) / f] × h",
+      "Mode = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × h",
+      "Empirical Relation: 3 Median = Mode + 2 Mean"
+    ]
+  },
+  "14": {
+    title: "Chapter 14: Probability",
+    formulas: [
+      "P(E) = Number of outcomes favorable to E / Total number of possible outcomes",
+      "Complementary Event: P(E) + P(not E) = 1",
+      "Range of Probability: 0 ≤ P(E) ≤ 1 (Impossible event = 0, Sure event = 1)"
+    ]
+  }
+};
+
+// Smart Offline Search Function for your AI Chatbox
+function getNcertClass10Answer(userInput) {
+  const text = userInput.toLowerCase();
+  
+  // Match by chapter number (e.g., "chapter 4" or "ch 8")
+  const chMatch = text.match(/(?:chapter|ch)\s*(\d+)/);
+  if (chMatch && ncertClass10Math[chMatch[1]]) {
+    const ch = ncertClass10Math[chMatch[1]];
+    return `📘 **${ch.title}**\n\n• ` + ch.formulas.join("\n• ");
+  }
+
+  // Match by topic keywords
+  const keywords = {
+    "real": "1", "hcf": "1", "lcm": "1", "irrational": "1",
+    "polynomial": "2", "zeroes": "2",
+    "linear": "3", "elimination": "3", "substitution": "3",
+    "quadratic": "4", "discriminant": "4", "roots": "4",
+    "ap": "5", "arithmetic": "5", "progression": "5",
+    "triangle": "6", "thales": "6", "bpt": "6", "similarity": "6",
+    "coordinate": "7", "distance": "7", "section": "7", "midpoint": "7",
+    "trigonometry": "8", "sin": "8", "cos": "8", "tan": "8", "identity": "8",
+    "elevation": "9", "depression": "9", "height": "9",
+    "circle": "10", "tangent": "10",
+    "sector": "11", "segment": "11", "arc": "11",
+    "volume": "12", "surface": "12", "mensuration": "12", "cone": "12", "cylinder": "12", "sphere": "12",
+    "mean": "13", "median": "13", "mode": "13", "statistics": "13",
+    "probability": "14", "dice": "14", "coin": "14", "card": "14"
+  };
+
+  for (let key in keywords) {
+    if (text.includes(key)) {
+      const ch = ncertClass10Math[keywords[key]];
+      return `📘 **${ch.title}**\n\n• ` + ch.formulas.join("\n• ");
+    }
+  }
+
+  return null; // Passes to your Gemini/OpenAI API if no offline match is found
+}
+
     const chatMessages = document.getElementById('chatMessages');
     const chatForm = document.getElementById('chatForm');
     const userInput = document.getElementById('userInput');
